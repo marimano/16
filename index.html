@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" type="text/css" href="./styles.css">
+    <title>Заняття 18</title>
+  </head>
+  <body>
+    <form>
+      <div>
+        <label for="name">Name:</label>
+        <input id="name" name="name" />
+        <span class="error-label">Name cannot be empty</span>
+      </div>
+      <div>
+        <label for="isAdmin">Are you admin?</label>
+        <input type="checkbox" id="isAdmin" name="isAdmin" />
+      </div>
+      <div>
+        <label for="fruit">Favourite fruit:</label>
+        <select id="fruit" name="fruit">
+          <option value="">-</option>
+          <option value="orange">Orange</option>
+          <option value="banana">Banana</option>
+          <option value="other">Other</option>
+        </select>
+        <span class="error-label">Fruit must be selected</span>
+      </div>
+      <div>
+        <button>OK</button>
+        <button type="button">Simple button</button>
+        <button type="reset">Clear</button>
+      </div>
+    </form>
+    <button class="show-modal-btn">Show modal</button>
+    <button id="take-path-btn">Put 'URL' please</button>
+    <a id="push-path-link" target="_blank"><button>show your 'prompt' web</button></a>
+
+    <div>
+      Current time:
+      <span class="time-label"></span>
+    </div>
+    <script src="./plan.js" defer></script>
+    <script src="./dropDown.js" defer></script>
+    <script src="./timer.js" defer></script>
+    <script src="./index.js" defer></script>
+  </body>
+</html>
